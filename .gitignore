@@ -1,0 +1,15 @@
+*.env
+db.properties
+config.properties
+target/
+*.class
+*.jar
+*.war
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+.DS_Store
+Thumbs.db
